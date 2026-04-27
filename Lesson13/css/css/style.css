@@ -1,0 +1,22 @@
+ul{
+    list-style-type: circle;
+    list-style-type: square;
+    list-style-image: url("../download.jfif");
+}
+
+ol{
+    list-style-type: upper-roman;
+}
+ol{
+    list-style-type: lower-roman;
+}
+ol{
+    background: #eeadee;
+    padding: 15px;
+}
+
+ol li{
+    background: #b16565;
+    padding: 10px;
+    margin-left: 30px;
+}
